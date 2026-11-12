@@ -1,0 +1,1 @@
+Only publish a cleaned notebook using synthetic data or approved aggregate information. Do not publish the original research notebook if it contains company data, campaign-level outputs, private paths, credentials, or serialized company model artifacts.
